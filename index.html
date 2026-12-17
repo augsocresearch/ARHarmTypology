@@ -257,6 +257,8 @@ footer.about{
   margin-top:10px; flex:none;
   font:400 11.5px/1.5 var(--body); color:var(--mist-dim);
 }
+footer.about p{margin:0;}
+footer.about p.funding{margin-top:2px; font-size:11px;}
 
 /* Table view: slides in from the right edge of the map window. */
 .search-wrap{position:relative;}
@@ -482,7 +484,8 @@ footer.about{
   </div>
 
   <footer class="about">
-    From a systematic review of AR crimes and harms (Crime Review &amp; Harm Review), traced to source papers. · Authors: Anonymous (under review) · Code MIT · Data CC BY 4.0 · Updated 2 December 2026.
+    <p>From a systematic review of AR crimes and harms (Crime Review &amp; Harm Review), traced to source papers. · Authors: Anonymous (under review) · Code MIT · Data CC BY 4.0 · Updated 17 December 2026.</p>
+    <p class="funding">This work was supported by the Research centre on Privacy, Harm Reduction and Adversarial Influence online [EP/V011189/1] (REPHRAIN) under the project Design Against Augmented Reality Crime (DAARC). This work was also supported by UK Research and Innovation (UKRI) under the UK’s Horizon Europe funding guarantee [EP/Z000068/1] (AUGSOC).</p>
   </footer>
 </div>
 
@@ -1903,7 +1906,7 @@ THIS SOFTWARE. (ISC licence) -->
   // To show a "How to cite" box, put the reference text here.
   var CITATION = "";
   // Shown at the bottom of the About tab.
-  var LAST_UPDATED = "2 December 2026";
+  var LAST_UPDATED = "17 December 2026";
   var AUTHORS = "Anonymous (withheld while the accompanying paper is under review)";
   (function buildAbout() {
     var crimeRefs = refs.filter(function (r) { return r.review !== "Harm"; }).length;
@@ -1938,6 +1941,7 @@ THIS SOFTWARE. (ISC licence) -->
       (CITATION ? '<h3>How to cite</h3><p class="citation">' + escapeHtml(CITATION) + '</p>' : '') +
       '<h3>Credits &amp; licence</h3>' +
       '<p>Authors: ' + escapeHtml(AUTHORS) + '.</p>' +
+      '<p>This work was supported by the Research centre on Privacy, Harm Reduction and Adversarial Influence online [EP/V011189/1] (REPHRAIN) under the project Design Against Augmented Reality Crime (DAARC). This work was also supported by UK Research and Innovation (UKRI) under the UK’s Horizon Europe funding guarantee [EP/Z000068/1] (AUGSOC).</p>' +
       '<p>Code is released under the MIT licence and the typology data under ' +
         '<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. ' +
         'Quoted excerpts from the source papers remain the copyright of their authors and publishers and are ' +
